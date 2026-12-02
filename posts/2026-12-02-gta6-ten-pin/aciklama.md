@@ -1,5 +1,4 @@
 Durum: paylaşılmadı
-Not: görselsiz (makale görselleri aktarılamadı)
 
 GTA 6'da Ten Pin kupası nasıl alınır? 🏍️
 
