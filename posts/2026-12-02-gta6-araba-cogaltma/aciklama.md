@@ -6,12 +6,15 @@ GTA 6'da araba çoğaltma glitch'i 🚗💰
 
 İki garajla istediğin arabanın kopyasını çıkarabiliyorsun. Şartlar: çoğaltılacak bir araba, iki ayrı garaj (Bölüm 2'de almaya başlıyorsun) ve hem Jason hem Lucia'ya erişim, yani Bölüm 1'de yapılamıyor.
 
-Garaj 2'ye farklı bir araba park et. Çoğaltacağın arabayı Garaj 1'e sür, diğer karakteri çağır, arabaya binip kepenk kapanana kadar garajdan çık. Telefondan Scooter Bros uygulamasını açıp Garaj 2'deki arabayı iste. Kamera gökyüzüne dönüp geri gelince orijinal arabanın üstünde duruyorsun, kopya Garaj 1'de bekliyor.
+Garaj 2'ye farklı bir araba park et. Çoğaltacağın arabaya bin, garaja park et. Arabadayken telefondan Scooter Bros uygulamasını açıp Garaj 2'deki arabayı talep et. Kamera gökyüzüne dönüp geri gelince orijinal arabanın üstünde duruyorsun.
 
-Kopyaları Moses'e, Bölüm 3'teysen Randy'ye ya da Spray n' Pay'e satabilirsin. Orijinal sende kalıyor.
+Arabaya bindikten sonra garajdan çıkana kadar inme, inersen çoğaltma başarısız oluyor. Kopyalar üst üste çıkabilir, üstteki arabayı sürüp çoğaltmaya devam edebilirsin.
+
+Kopya tüm modifikasyonları koruyor ama depolama alanı çoğalmıyor. Modifiyeli fiyattan satılıyor (Moses, Bölüm 3'te Randy, Spray n' Pay). Randy için araba çalarken fazlaları çoğaltıp bir kopyayı ona verebilir, birini kendine ayırabilirsin.
 
 Kaydet, garaja girmeden lazım olur 📌
 
 Kaynak: GameRant, DigitalNexus
+Video: Xte
 
 #gta6 #gta6rehber #grandtheftauto6 #gta #rockstar #oyunluyorum
